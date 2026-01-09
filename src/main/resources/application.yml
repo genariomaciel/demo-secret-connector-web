@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: demo-web-secret-connector
+
+tech-ponto-tech:
+  region: "us-east-1"
+  access-key: "local-stack-id"
+  secret-key: "local-stack-secret"
+  endpoint: "http://localhost:4566"
